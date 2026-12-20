@@ -1,0 +1,6 @@
+{
+  "name": "Toán 10 – Ứng dụng hệ phương trình bậc nhất ba ẩn",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh cho Bài 2: Ứng dụng của hệ phương trình bậc nhất ba ẩn (Toán 10 – Chuyên đề học tập – KNTT, trang 15–22), tích hợp giải hệ chính xác bằng phân số, mô phỏng tương tác, SGK tương tác, luyện tập và gia sư AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
